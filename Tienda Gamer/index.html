@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>GameStore - Tienda de Videojuegos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎮 GameStore</h1>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="agregar.html">Administrar Videojuegos</a>
+    </nav>
+</header>
+
+<main>
+
+    <section>
+        <h2>Catálogo de Videojuegos</h2>
+
+        <input 
+            type="text" 
+            id="busqueda" 
+            placeholder="Buscar por nombre, categoría o plataforma">
+
+        <div id="listaProductos"></div>
+    </section>
+
+    <section>
+        <h2>🛒 Carrito de Compras</h2>
+
+        <div id="carrito"></div>
+
+        <h3>Total: $<span id="total">0</span></h3>
+    </section>
+
+</main>
+
+<footer>
+    <p>Proyecto Front-End con JavaScript</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

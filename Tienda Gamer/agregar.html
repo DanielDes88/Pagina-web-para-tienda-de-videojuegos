@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Administrar Videojuegos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Administrar Videojuegos</h1>
+
+    <nav>
+        <a href="index.html">Volver a la tienda</a>
+        <a href="agregar.html">Administrar Videojuegos</a>
+    </nav>
+</header>
+
+<main>
+
+    <section>
+        <h2>Agregar Videojuego</h2>
+
+        <form id="formProducto">
+
+            <label>Nombre del videojuego</label>
+            <input 
+                type="text" 
+                id="nombre" 
+                placeholder="Ej: Elden Ring">
+
+            <label>Precio</label>
+            <input 
+                type="number" 
+                id="precio" 
+                placeholder="Ej: 39990">
+
+            <label>Categoría</label>
+            <input 
+                type="text" 
+                id="categoria" 
+                placeholder="Ej: RPG, Acción, JRPG">
+
+            <label>Plataforma</label>
+            <select id="plataforma">
+                <option value="">Seleccione una plataforma</option>
+                <option>PC</option>
+                <option>PlayStation 5</option>
+                <option>Xbox Series X</option>
+                <option>Nintendo Switch</option>
+            </select>
+
+            <button type="submit">Guardar Videojuego</button>
+
+        </form>
+
+        <p id="mensaje"></p>
+    </section>
+
+    <section>
+        <h2>Videojuegos Registrados</h2>
+        <div id="listaAdmin"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Administración de productos - GameStore</p>
+</footer>
+
+<script src="js/agregar.js"></script>
+</body>
+</html>
